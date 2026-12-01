@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Numerik | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Mengambil font dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Kelom<span>pok 1</span></div>
+        <div class="nav-info">Metode Numerik</div>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <h1>Solusi Akar Persamaan</h1>
+            <p>Pilih metode perhitungan untuk mendapatkan akar persamaan secara akurat beserta langkah-langkah detailnya.</p>
+        </header>
+
+        <section class="method-grid">
+            <!-- Card Bisection -->
+            <div class="card bisection">
+                <div class="icon-box">
+                    <div class="icon green"></div>
+                </div>
+                <h2>Metode Bisection</h2>
+                <p>Metode bagi dua yang membagi interval secara konsisten hingga menemukan akar.</p>
+                <button onclick="window.location.href='bisection.html'" class="btn btn-green">Pilih Metode</button>
+            </div>
+
+            <!-- Card Regula Falsi -->
+            <div class="card regula-falsi">
+                <div class="icon-box">
+                    <div class="icon red"></div>
+                </div>
+                <h2>Regula Falsi</h2>
+                <p>Metode posisi palsu yang menggunakan kemiringan garis untuk mempercepat hasil.</p>
+                <button onclick="window.location.href='regula-falsi.html'" class="btn btn-red">Pilih Metode</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kalkulator Numerik - Perpaduan Presisi & Kemudahan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

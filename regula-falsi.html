@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Regula Falsi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">
+            Kelom<span>pok 1</span>
+        </div>
+        <a href="index.html" class="back-link">← Kembali</a>
+    </nav>
+
+    <main class="container">
+        <section class="calc-card border-red">
+            <h2 class="text-red">Metode Regula Falsi</h2>
+            <p class="subtitle">Metode posisi palsu untuk konvergensi yang lebih dinamis.</p>
+
+            <div class="input-group">
+                <label>Fungsi f(x)</label>
+                <input type="text" id="functionInput" placeholder="Contoh: x^3 - x - 1">
+            </div>
+
+            <div class="grid-inputs">
+                <div class="input-group">
+                    <label>Batas A (a)</label>
+                    <input type="number" id="lowerBound" step="any">
+                </div>
+                <div class="input-group">
+                    <label>Batas B (b)</label>
+                    <input type="number" id="upperBound" step="any">
+                </div>
+                <div class="input-group">
+                    <label>Toleransi (ε)</label>
+                    <input type="number" id="tolerance" step="any" value="0.0001">
+                </div>
+            </div>
+
+            <button onclick="calculateRegulaFalsi()" class="btn btn-red">Hitung Akar</button>
+        </section>
+
+        <section id="resultSection" class="result-container hidden">
+            <h3>Langkah Penyelesaian</h3>
+            <div id="statusMessage"></div>
+            <div class="table-wrapper">
+                <table id="iterationTable">
+                    <thead>
+                        <tr>
+                            <th>i</th>
+                            <th>a</th>
+                            <th>b</th>
+                            <th>c (Titik Palsu)</th>
+                            <th>f(c)</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div id="finalResult" class="final-box border-red-left"></div>
+        </section>
+    </main>
+
+    <script src="regula-falsi.js"></script>
+</body>
+</html>
